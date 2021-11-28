@@ -1,3 +1,5 @@
+```SQL
+
 spring:
   datasource:
     url: jdbc:postgresql://localhost:5432/ot111_ong
@@ -5,3 +7,5 @@ spring:
     password: postgres
   jpa:
     show-sql: true
+
+```
