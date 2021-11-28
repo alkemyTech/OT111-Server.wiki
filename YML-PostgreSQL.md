@@ -1,4 +1,4 @@
-```SQL
+```yaml:
 
 spring:
   datasource:
