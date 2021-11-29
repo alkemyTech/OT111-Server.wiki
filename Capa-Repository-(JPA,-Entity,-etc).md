@@ -1,5 +1,8 @@
-[Difference Between @JoinColumn and mappedBy](https://www.baeldung.com/jpa-joincolumn-vs-mappedby)### convenciones
+[Difference Between @JoinColumn and mappedBy](https://www.baeldung.com/jpa-joincolumn-vs-mappedby)
+
+### Convenciones:
 * las entidades van a tener sufijo Entity
+* En entidades, en campos String not null agregamos validador con anotacion @NotEmpty de javax.validation.constraints.NotEmpty; (agregada dependencia hibernate-validator) 
 
 ### Tutoriales varios
 * [Using Java 8 Date and Time classes](https://jdbc.postgresql.org/documentation/head/8-date-time.html)
