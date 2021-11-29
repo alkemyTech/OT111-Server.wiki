@@ -1,4 +1,4 @@
-Instrucciones de uso para prueba de json web token (JWT) en POSTMAN:
+## Instrucciones de uso para prueba de json web token (JWT) en POSTMAN:
 
 1. Levantar el código en el IDE.
 2. Abrir Postman y crear una nueva Collection.
@@ -19,8 +19,6 @@ Instrucciones de uso para prueba de json web token (JWT) en POSTMAN:
 9. Ejecutamos y deberíamos ver el mensaje retornado.
 
 <-------------- English --------------->
-
-Instructions for testing json web token (JWT) in POSTMAN:
 
 1. Run the code in the IDE.
 2. Open Postman and create a new Collection.
