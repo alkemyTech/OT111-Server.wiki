@@ -20,7 +20,8 @@ V0.1__user.sql
 
 Script ejemplo
 
-`create table member (
+```
+create table member (
 --  Fields
     id int8 NOT NULL GENERATED ALWAYS AS IDENTITY,
     name VARCHAR(100) NOT NULL,
@@ -38,6 +39,7 @@ Script ejemplo
     deleted bool NOT NULL DEFAULT FALSE,
 
     CONSTRAINT member_pk PRIMARY KEY (id)
-);`
+);
+```
 
-NOTA: el campo id de una tabla se podria llamar id (asi solo) o id_nombre_dela_tabla, pero por convencion del equipo vamos por id (solo id)
+> NOTA: el campo id de una tabla se podria llamar id (asi solo) o id_nombre_dela_tabla, pero por convencion del equipo vamos por id (solo id)
