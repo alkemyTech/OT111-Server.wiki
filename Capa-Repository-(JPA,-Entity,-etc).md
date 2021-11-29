@@ -1,4 +1,4 @@
-### convenciones
+[Difference Between @JoinColumn and mappedBy](https://www.baeldung.com/jpa-joincolumn-vs-mappedby)### convenciones
 * las entidades van a tener sufijo Entity
 
 ### Tutoriales varios
