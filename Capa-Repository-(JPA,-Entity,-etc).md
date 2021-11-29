@@ -4,6 +4,7 @@
 * las entidades van a tener sufijo Entity
 * En entidades:
  > en campos String not null agregamos validador con anotacion @NotEmpty  de javax.validation.constraints.NotEmpty; (agregada dependencia hibernate-validator). 
+
 > en campos con otro tipo de dato no primitivo y que no esten por defecto en BD usamos validador @NotNull.
 
 
